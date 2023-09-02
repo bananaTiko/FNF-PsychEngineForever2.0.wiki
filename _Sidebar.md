@@ -1,1 +1,1 @@
-![Gfboombox](https://github.com/bananaTiko/FNF-PsychEngineForever2.0/assets/111482265/6f759d6a-5c76-43cf-963d-18e27411cfb6)
+![Gfboombox](https://github.com/bananaTiko/FNF-PsychEngineForever2.0/assets/111482265/6f759d6a-5c76-43cf-963d-18e27411cfb6) ![Boyfriend](https://github.com/bananaTiko/FNF-PsychEngineForever2.0/assets/111482265/4fa1f0fc-34b5-49af-b824-565c25bcfcba)
